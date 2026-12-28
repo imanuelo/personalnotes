@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #4297FF;
+    --primary-hover: #2F80E6;
+    --light: #EAF3FF;
+    --background: #F7F9FC;
+    --surface: #fff;
+    --text: #1E293B;
+    --text-muted: #64748B;
+    --border: #E2E8F0;
+    --danger: #EF4444;
+    --danger-hover: #DC2626;
+    --hover: #0F172A;
+    --radius: 8px;
+}
+
+body {
+    font-family: "Roboto";
+    color: var(--text);
+    background-color: var(--background);
+}
+
+.container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+.heading {
+    font-size: 24px;
+}
+
+.subheading {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.site-header {
+    border-bottom: 1px solid var(--border);
+    background-color: var(--surface);
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 120px;
+}
+
+.site-footer {
+    width: auto;
+    height: 96px;
+    border-top: 1px solid var(--border);
+    background-color: var(--surface);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+}
+
+.brand-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.button {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.primary {
+    color: var(--surface);
+    border-radius: var(--radius);
+    background-color: var(--primary);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.sec {
+    color: var(--text);
+    border-radius: var(--radius);
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button-sec:hover {
+    background-color: var(--background);
+}
+
+.main-section {
+    width: auto;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.new-note {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.maskot {
+    width: 180px;
+    height: auto;
+    position: absolute;
+    top: -158px;
+}
+
+.icon-button {
+    width: 76px;
+    height: 76px;
+    background-color: var(--light);
+    border: 1px solid var(--primary);
+    border-radius: var(--radius);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.text-add {
+    font-weight: 400;
+    color: var(--text);
+    font-size: 16px;
+}
