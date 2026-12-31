@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ name }} - Personal Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navigation">
+            <div class="container">
+                <a href="{% url 'main:show_note' %}" class="brand-container">
+                    <h2 class="heading">Personal Notes</h2>
+                    <p class="subheading">Simple app that helps you make a note for studying in class</p>
+                </a>
+                <div class="buttons">
+                    <a href="" class="button sec">Login</a>
+                    <a href="" class="button primary">Sign Up</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="notes-section">
+            <div class="content-header">
+                <h2 class="heading">All Notes</h2>
+                <a href="" class="button primary">
+                    <i class="fa-regular fa-plus" style="color: var(--surface); margin-right: 6px;"></i>
+                    New Note
+                </a>
+            </div>
+            <div class="notes-grid">
+                {% for note in note_list %}
+                    <article class="note-card">
+                        <div class="text-note">
+                            <h3 class="heading-note">{{ note.title }}</h3>
+                            <p class="description">
+                                {{ note.description }}
+                            </p>
+                        </div>
+                        <div class="info-menu">
+                            <p class="description">{{ note.created_at|date:"d F Y, H:i" }}</p>
+                            <div class="buttons">
+                                <a href="" class="button sec">Edit</a>
+                                <a href="" class="button danger">Delete</a>
+                            </div>
+                        </div>
+                    </article>
+                {% endfor %}
+            </div>
+            <img src="/static/img/maskot/maskot-6.png" alt="Beruang bergoyang" class="maskot maskot-6">
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p class="subheading">&copy; Juan Imanuel 2026. Faculty of Computer Science, Universitas Indonesia</p>
+        </div>
+    </footer>
+</body>
+</html>

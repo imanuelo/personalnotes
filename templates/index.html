@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Notes</title>
+    <title>{{ name }} - Personal Notes</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -12,21 +12,23 @@
 </head>
 <body>
     <header class="site-header">
-        <div class="container">
-            <div class="brand-container">
-                <h2 class="heading">Personal Notes</h2>
-                <p class="subheading">Simple app that helps you make a note for studying in class</p>
+        <nav class="navigation">
+            <div class="container">
+                <a href="{% url 'main:show_main' %}" class="brand-container">
+                    <h2 class="heading">Personal Notes</h2>
+                    <p class="subheading">Simple app that helps you make a note for studying in class</p>
+                </a>
+                <div class="buttons">
+                    <a href="" class="button sec">Login</a>
+                    <a href="" class="button primary">Sign Up</a>
+                </div>
             </div>
-            <div class="buttons">
-                <a href="" class="button sec">Login</a>
-                <a href="" class="button primary">Sign Up</a>
-            </div>
-        </div>
+        </nav>
     </header>
     <main>
         <section class="main-section container">
             <div class="new-note">
-                <img src="/static/img/maskot/maskot-1.png" alt="Beruang bingung" class="maskot">
+                <img src="/static/img/maskot/maskot-1.png" alt="Beruang bingung" class="maskot maskot-1">
                 <a href="" class="icon-button">
                     <i class="fa-regular fa-plus" style="font-size: 28px; color: var(--primary);"></i>
                 </a>

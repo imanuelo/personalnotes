@@ -28,7 +28,6 @@ body {
 .container {
     max-width: 1320px;
     margin: 0 auto;
-    padding: 0 1.5rem;
 }
 
 a {
@@ -73,6 +72,10 @@ a {
     gap: 4px;
 }
 
+.brand-container .heading {
+    color: var(--text);
+}
+
 .buttons {
     display: flex;
     gap: 8px;
@@ -105,13 +108,32 @@ a {
     transition: 0.3s;
 }
 
-.button-sec:hover {
+.sec:hover {
     background-color: var(--background);
+}
+
+.logout {
+    color: var(--danger);
+    background-color: var(--surface);
+    border: 1px solid var(--danger);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout:hover {
+    background-color: var(--background);
+}
+
+.danger {
+    color: var(--surface);
+    background-color: var(--danger);
+    border-radius: var(--radius);
 }
 
 .main-section {
     width: auto;
-    height: 800px;
+    height: 850px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -127,8 +149,18 @@ a {
 .maskot {
     width: 180px;
     height: auto;
+}
+
+.maskot-1 {
     position: absolute;
     top: -158px;
+}
+
+.maskot-6 {
+    position: absolute;
+    bottom: 56px;
+    right: 40px;
+    transform: rotate(16deg);
 }
 
 .icon-button {
@@ -147,4 +179,75 @@ a {
     font-weight: 400;
     color: var(--text);
     font-size: 16px;
+}
+
+.notes-section {
+    width: auto;
+    height: 850px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1320px;
+    width: 100%;
+    padding-top: 56px;
+    padding-bottom: 32px;
+}
+
+.notes-grid {
+    max-width: 1320px;
+    max-height: 632px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    overflow-y: auto;
+    scrollbar-width: none;
+    gap: 24px;
+}
+
+.note-card {
+    background-color: var(--surface);
+    width: 100%;
+    height: 192px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.05);
+}
+
+.heading-note {
+    font-weight:700;
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.info-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+}
+
+.description {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 18px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.info-menu .buttons .button {
+    font-size: 14px
 }
